@@ -7,9 +7,36 @@
     <title>Harmoni om oss</title>
 
     <link rel="icon" type="image/x-icon" href="LOGO.png">
-    <link rel="stylesheet"s href="om-oss.css">
+    <link rel="stylesheet" href="om-oss.css">
+
+    <style>
+    /* customizable snowflake styling */
+    .snowflake {
+      color: #fff;
+      font-size: 1em;
+      font-family: Arial, sans-serif;
+      text-shadow: 0 0 5px #000;
+    }
+
+    .snowflake,.snowflake .inner{animation-iteration-count:infinite;animation-play-state:running}@keyframes snowflakes-fall{0%{transform:translateY(0)}100%{transform:translateY(110vh)}}@keyframes snowflakes-shake{0%,100%{transform:translateX(0)}50%{transform:translateX(80px)}}.snowflake{position:fixed;top:-10%;z-index:9999;-webkit-user-select:none;user-select:none;cursor:default;pointer-events:none;animation-name:snowflakes-shake;animation-duration:3s;animation-timing-function:ease-in-out}.snowflake .inner{animation-duration:10s;animation-name:snowflakes-fall;animation-timing-function:linear}.snowflake:nth-of-type(0){left:1%;animation-delay:0s}.snowflake:nth-of-type(0) .inner{animation-delay:0s}.snowflake:first-of-type{left:10%;animation-delay:1s}.snowflake:first-of-type .inner,.snowflake:nth-of-type(8) .inner{animation-delay:1s}.snowflake:nth-of-type(2){left:20%;animation-delay:.5s}.snowflake:nth-of-type(2) .inner,.snowflake:nth-of-type(6) .inner{animation-delay:6s}.snowflake:nth-of-type(3){left:30%;animation-delay:2s}.snowflake:nth-of-type(11) .inner,.snowflake:nth-of-type(3) .inner{animation-delay:4s}.snowflake:nth-of-type(4){left:40%;animation-delay:2s}.snowflake:nth-of-type(10) .inner,.snowflake:nth-of-type(4) .inner{animation-delay:2s}.snowflake:nth-of-type(5){left:50%;animation-delay:3s}.snowflake:nth-of-type(5) .inner{animation-delay:8s}.snowflake:nth-of-type(6){left:60%;animation-delay:2s}.snowflake:nth-of-type(7){left:70%;animation-delay:1s}.snowflake:nth-of-type(7) .inner{animation-delay:2.5s}.snowflake:nth-of-type(8){left:80%;animation-delay:0s}.snowflake:nth-of-type(9){left:90%;animation-delay:1.5s}.snowflake:nth-of-type(9) .inner{animation-delay:3s}.snowflake:nth-of-type(10){left:25%;animation-delay:0s}.snowflake:nth-of-type(11){left:65%;animation-delay:2.5s}
+    </style>
 </head>
 <body>
+    <div class="snowflakes" aria-hidden="true">
+        <div class="snowflake"><div class="inner">❅</div></div>
+        <div class="snowflake"><div class="inner">❅</div></div>
+        <div class="snowflake"><div class="inner">❅</div></div>
+        <div class="snowflake"><div class="inner">❅</div></div>
+        <div class="snowflake"><div class="inner">❅</div></div>
+        <div class="snowflake"><div class="inner">❅</div></div>
+        <div class="snowflake"><div class="inner">❅</div></div>
+        <div class="snowflake"><div class="inner">❅</div></div>
+        <div class="snowflake"><div class="inner">❅</div></div>
+        <div class="snowflake"><div class="inner">❅</div></div>
+        <div class="snowflake"><div class="inner">❅</div></div>
+        <div class="snowflake"><div class="inner">❅</div></div>
+    </div>
+
     <header>
         <div class="brand">
             <h1>Om Oss</h1>
@@ -18,8 +45,6 @@
     <main>
         <section>
             <p>
-                
-                
                 Vi är en liten familj som redan 2002 började arbeta inom restaurang och
             catering. Sedan dess har vi lockat matgäster från när och fjärran, yngre
             som äldre, vars smaklökar alltid har tillfredsställs.
@@ -33,19 +58,19 @@
             av bl.a den Italienska, Libanesiska och Svenska matkulturen.
             Att kalla våran restaurang för Harmoni anspelar på såväl de angenäma
             smaker vi skapar i vårat öppna kök som den kärlek vi har inom familjen.</p>
-            <!--<a href="..." class="meny">Vår meny</a>-->
+            <a href="..." class="meny">Vår meny</a>
         </section>
     </main>
     <footer>
         <div class="follow-card">
-                <h3>följ oss på</h3>
-                <p>Instagram :<a href="https://www.instagram.com/harmoni_molnbo2002?vrfl=MWJ5YnI5anM1MmVmbg==" target="_blank">Harmoni_molnbo2002</a></p>
-                <p>Facebook :<a href="https://www.facebook.com/share/14xSgZM97Tg/" target="_blank">Harmoni Mölnbo</a></p>
-                <p>Tiktok :<a href="https://www.tiktok.com/@harmoni.mlnbo.res?is_from_webapp=1&sender_device=pc" target="_blank">Harmoni Mölnbo Restaurang</a></p>
-                <p>Telefonnummer : <a href="tel:072-150 72 74">072-150 72 74</a></p>
-                <p>Adress : <a href="https://maps.app.goo.gl/VzfkuZ7yirHvtqJ88" target="_blank">Fagernäsvägen 2, 153 60 Mölnbo</a></p>
-                <p>&copy; 2023 Harmoni Restaurang & Kafé. Alla rättigheter förbehållna.</p>
-            </div>
+            <h3>följ oss på</h3>
+            <p>Instagram :<a href="https://www.instagram.com/harmoni_molnbo2002?vrfl=MWJ5YnI5anM1MmVmbg==" target="_blank">Harmoni_molnbo2002</a></p>
+            <p>Facebook :<a href="https://www.facebook.com/share/14xSgZM97Tg/" target="_blank">Harmoni Mölnbo</a></p>
+            <p>Tiktok :<a href="https://www.tiktok.com/@harmoni.mlnbo.res?is_from_webapp=1&sender_device=pc" target="_blank">Harmoni Mölnbo Restaurang</a></p>
+            <p>Telefonnummer : <a href="tel:072-150 72 74">072-150 72 74</a></p>
+            <p>Adress : <a href="https://maps.app.goo.gl/VzfkuZ7yirHvtqJ88" target="_blank">Fagernäsvägen 2, 153 60 Mölnbo</a></p>
+            <p>&copy; 2023 Harmoni Restaurang &amp; Kafé. Alla rättigheter förbehållna.</p>
+        </div>
     </footer>
 </body>
 </html>
