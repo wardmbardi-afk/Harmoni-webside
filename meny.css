@@ -604,3 +604,40 @@ footer {
 @media (prefers-reduced-motion: reduce) {
     .snowflakes { display: none; }
 }
+
+.go-upp-button {
+  position: fixed;
+  bottom: 20px;
+  left: 50%; /* 50% puts it in the exact middle */
+  transform: translateX(-50%);
+  
+  /* Makes it a perfect circle */
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  
+  /* Centers the arrow inside */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  /* Clear / transparent look (adjust colors as you like) */
+  background-color: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(5px);
+  border: 2px solid #ffddb7;
+  color: #ffddb7;
+  font-size: 20px;
+  cursor: pointer;
+
+  /* Hidden by default */
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  z-index: 1000;
+}
+
+/* Class added by JavaScript when scrolling down */
+.go-upp-button.show {
+  opacity: 1;
+  pointer-events: auto;
+}

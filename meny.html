@@ -9,7 +9,8 @@
     <link rel="icon" type="image/x-icon" href="LOGO.png">
     <link rel="stylesheet" href="meny.css">
 </head>
-<body>
+<body id="Meny">
+
     <div class="snowflakes" aria-hidden="true">
         <div class="snowflake"><div class="inner">❅</div></div>
         <div class="snowflake"><div class="inner">❅</div></div>
@@ -24,14 +25,14 @@
         <div class="snowflake"><div class="inner">❅</div></div>
         <div class="snowflake"><div class="inner">❅</div></div>
     </div>
-
+    
     <header>
-        <div class="brand">
+        <div class="brand" >
             <h1>Meny</h1>
         </div>
     </header>
-
-    <nav class="kategorier" aria-label="Menykategorier">
+            
+        <nav class="kategorier" aria-label="Menykategorier">
         <a href="#forratter">Förrätter</a>
         <a href="#pizza">Pizza</a>
         <a href="#kebab">Kebab / Gyros</a>
@@ -447,6 +448,7 @@
                 <li><div class="rad"><span class="namn">6. Mix grill (kyckling, shish kebab, oxfilé)</span><span class="pris">249:-</span></div></li>
             </ul>
         </section>
+        <button class="go-upp-button" onclick="document.getElementById('Meny').scrollIntoView({ behavior: 'smooth' })">&#9650;</button>
 
     </main>
 
@@ -457,6 +459,16 @@
             <p>&copy; 2023 Harmoni Restaurang &amp; Kafé. Alla rättigheter förbehållna.</p>
         </div>
     </footer>
+    <script>
+        const upButton = document.querySelector('.go-upp-button');
 
+        window.addEventListener('scroll', () => {
+        if (window.scrollY > 300) {
+            upButton.classList.add('show');
+        } else {
+      upButton.classList.remove('show');
+        }
+        });
+    </script>
 </body>
 </html>
